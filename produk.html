@@ -95,8 +95,9 @@
         <div class="section-heading">
           <p class="eyebrow">Katalog</p>
           <h2 id="produk-title">Produk Kopi Lokal</h2>
-          <p id="produk-status" class="produk-status">Produk belum dimuat.</p>
-          <p id="produk-unggulan">Produk unggulan akan ditentukan melalui JavaScript.</p>
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+          <p id="produk-ringkasan" class="produk-status">Menunggu data produk.</p>
+          <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
         </div>
 
         <p class="filter-label">Kategori</p>
@@ -118,7 +119,7 @@
 
         <p id="produk-penghitung" class="produk-penghitung" aria-live="polite">Penghitung kategori belum dimuat.</p>
 
-        <div id="produk-grid" class="product-grid" aria-live="polite"></div>
+        <div id="produk-dinamis" class="product-grid" aria-live="polite"></div>
       </section>
 
       <section aria-labelledby="harga-title">
@@ -174,6 +175,6 @@
     <footer class="site-footer">
       <p>&copy; 2026 Seduh Nusantara. Data pada halaman ini bersifat dummy.</p>
     </footer>
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </body> 
 </html>

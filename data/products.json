@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kopi-gayo",
+    "name": "Kopi Gayo",
+    "category": "Kopi Unggulan",
+    "price": 15000,
+    "stock": 12,
+    "featured": true,
+    "description": "Kopi pilihan unggulan dengan cita rasa khas dataran tinggi Gayo.",
+    "discount": 10,
+    "image": "assets/images/KopiGayo.jpg",
+    "imageAlt": "Secangkir kopi Gayo hitam dengan biji kopi di piring"
+  },
+  {
+    "id": "kopi-tubruk",
+    "name": "Kopi Tubruk",
+    "category": "Kopi Tradisional",
+    "price": 68000,
+    "stock": 8,
+    "featured": false,
+    "description": "Kopi tubruk tradisional yang diseduh langsung bersama ampasnya.",
+    "discount": 0,
+    "image": "assets/images/KopiTubruk.jpg",
+    "imageAlt": "Secangkir kopi tubruk dengan ampas di atas cangkir putih"
+  },
+  {
+    "id": "kopi-susu-gula-aren",
+    "name": "Kopi Susu Gula Aren",
+    "category": "Minuman Kopi",
+    "price": 18000,
+    "stock": 5,
+    "featured": true,
+    "description": "Es kopi susu dengan manis gula aren yang pas.",
+    "discount": 20,
+    "image": "assets/images/gula-aren.jpg",
+    "imageAlt": "Es kopi susu gula aren di samping potongan gula aren"
+  },
+  {
+    "id": "es-kopi-nusantara",
+    "name": "Es Kopi Nusantara",
+    "category": "Minuman Kopi",
+    "price": 17000,
+    "stock": 0,
+    "featured": false,
+    "description": "Es kopi berlapis susu dengan cendol hijau yang segar.",
+    "discount": 0,
+    "image": "assets/images/EsKopiNusantara.jpg",
+    "imageAlt": "Es kopi Nusantara berlapis susu dan cendol hijau"
+  },
+  {
+    "id": "kopi-robusta",
+    "name": "Kopi Robusta",
+    "category": "Kopi Tradisional",
+    "price": 75000,
+    "stock": 6,
+    "featured": false,
+    "description": "Kopi robusta pekat dengan cita rasa tradisional.",
+    "discount": 5,
+    "image": "assets/images/KopiRobusta.png",
+    "imageAlt": "Semangkuk biji kopi robusta di atas karung goni"
+  },
+  {
+    "id": "kopi-susu-pandan",
+    "name": "Kopi Susu Pandan",
+    "category": "Minuman Kopi",
+    "price": 20000,
+    "stock": 4,
+    "featured": false,
+    "description": "Kopi susu dingin dengan sentuhan aroma pandan.",
+    "discount": 5,
+    "image": "assets/images/KopiSGA.jpg",
+    "imageAlt": "Segelas es kopi susu dengan sedotan"
+  }
+]
