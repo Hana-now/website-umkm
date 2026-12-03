@@ -47,10 +47,15 @@ function setStatus(state, message) {
 //E06: renderProducts dan empat state UI
 //Membuat satu kartu produk dari satu object JSON (belum dimasukkan ke halaman)
 function createProductCard(product) {
-  const card = document.createElement("article");
-  card.classList.add("product-card");
+  // wrapper kolom Bootstrap
+  const column = document.createElement("article");
+  column.className = "col-md-6 col-lg-4";
+
+  const card = document.createElement("div");
+  card.className = "card product-card h-100 shadow-sm";
 
   const photo = document.createElement("img");
+  photo.className = "card-img-top";
   photo.src = product.image;
   photo.alt = product.imageAlt;
   photo.width = 600;
@@ -58,18 +63,23 @@ function createProductCard(product) {
   photo.loading = "lazy";
   photo.decoding = "async";
 
+  const body = document.createElement("div");
+  body.className = "card-body d-flex flex-column gap-2";
+
   const title = document.createElement("h3");
+  title.className = "h5 card-title mb-0";
   title.textContent = product.name;
 
   const category = document.createElement("p");
-  category.classList.add("category-note");
+  category.classList.add("category-note", "mb-0");
   category.textContent = product.category;
 
   const description = document.createElement("p");
+  description.className = "card-text mb-0";
   description.textContent = product.description;
 
   const price = document.createElement("p");
-  price.classList.add("price");
+  price.classList.add("price", "mb-0");
   if (product.discount > 0) {
     const originalPrice = document.createElement("s");
     originalPrice.textContent = formatRupiah(product.price);
@@ -90,14 +100,16 @@ function createProductCard(product) {
   }
   stock.textContent = stockInfo.label;
 
-  card.append(photo, title, category, description, price, stock);
-  return card;
+  body.append(title, category, description, price, stock);
+  card.append(photo, body);
+  column.append(card);
+  return column;
 }
 
 //Empty state: dipakai saat tidak ada produk yang cocok dengan filter
 function createEmptyState() {
   const empty = document.createElement("p");
-  empty.classList.add("empty-state");
+  empty.classList.add("empty-state", "col-12");
   empty.textContent = activeStock === "Semua"
     ? `Belum ada produk pada kategori ${activeCategory}.`
     : `Belum ada produk pada kategori ${activeCategory} dengan status stok ${activeStock}.`;
@@ -208,19 +220,4 @@ tombolStok.forEach((button) => {
   });
 });
 
-//Menu hamburger. app.js tidak lagi dimuat di halaman ini, jadi fungsinya dipasang di sini
-function aktifkanMenu() {
-  const tombol = document.querySelector(".nav-toggle");
-  const menu = document.querySelector("#menu");
-  if (!tombol || !menu) return;
-
-  const label = tombol.querySelector(".sr-only");
-  tombol.addEventListener("click", () => {
-    const terbuka = menu.classList.toggle("is-open");
-    tombol.setAttribute("aria-expanded", String(terbuka));
-    if (label) label.textContent = terbuka ? "Tutup menu" : "Buka menu";
-  });
-}
-
-aktifkanMenu();
 loadProducts();

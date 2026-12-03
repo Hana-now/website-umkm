@@ -390,19 +390,6 @@ audio { max-width: 100%; }
   .nav { flex-direction: row; align-items: center; justify-content: space-between; }
 }
 
-.js-product-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-  gap: var(--space-4);
-}
-
-.js-product-card {
-  padding: var(--space-4);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  background: var(--color-surface);
-}
-
 .stock-badge {
   display: inline-flex;
   margin-block-start: var(--space-2);
@@ -587,3 +574,58 @@ audio { max-width: 100%; }
 .catalog-status.loading { color: #92400e; background: #fef3c7; border-color: #fcd34d; }
 .catalog-status.success { color: #166534; background: #dcfce7; border-color: #86efac; }
 .catalog-status.error { color: #991b1b; background: #fee2e2; border-color: #fca5a5; }
+
+/* ===== P14: penyesuaian Bootstrap ===== */
+/* Card produk (hanya kartu Bootstrap, bukan kartu lama di index.html) */
+.product-card.card {
+  padding: 0;
+  margin-block: 0;
+  overflow: hidden;
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+}
+.product-card.card .card-img-top {
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 0;
+}
+.product-card.card .price { margin-top: 0; }
+.product-card .price { margin-top: 0; }
+
+/* Tombol: warna brand */
+.btn-primary {
+  --bs-btn-bg: var(--color-primary);
+  --bs-btn-border-color: var(--color-primary);
+  --bs-btn-hover-bg: var(--color-primary-strong);
+  --bs-btn-hover-border-color: var(--color-primary-strong);
+  --bs-btn-active-bg: var(--color-primary-strong);
+  --bs-btn-active-border-color: var(--color-primary-strong);
+}
+.btn-outline-secondary {
+  --bs-btn-color: var(--color-primary);
+  --bs-btn-border-color: var(--color-border);
+  --bs-btn-hover-bg: var(--color-primary);
+  --bs-btn-hover-border-color: var(--color-primary);
+  --bs-btn-hover-color: #fff;
+}
+
+/* Accordion */
+.accordion {
+  --bs-accordion-border-color: var(--color-border);
+  --bs-accordion-active-bg: var(--color-surface-soft);
+  --bs-accordion-active-color: var(--color-primary-strong);
+}
+
+/* Fokus keyboard (Bootstrap menghilangkan outline, kita kembalikan) */
+.btn:focus-visible,
+.accordion-button:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+/* Badge brand */
+.badge-gold  { color: var(--color-text); background-color: var(--color-accent); }
+.badge-navy  { color: #fff; background-color: var(--color-primary); }
+.badge-green { color: #166534; background-color: #dcfce7; }
+.badge-cream { color: var(--color-text); background-color: var(--color-surface-soft); border: 1px solid var(--color-accent-strong); }
+.product-card .badge { font-size: 0.8rem; padding: 0.4em 0.75em; }
