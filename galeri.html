@@ -1,80 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Galeri Seduh Nusantara - Website UMKM</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-    <header class="site-header">
-      <nav class="nav" aria-label="Navigasi utama">
-        <a class="brand" href="index.html">Seduh Nusantara</a>
-        <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false">
-          <span class="sr-only">Buka menu</span>
-          <span class="hamburger"></span>
-        </button>
-        <ul id="menu" class="nav-menu">
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
-          <li><a aria-current="page" href="galeri.html">Galeri</a></li>
-          <li><a href="kontak.html">Kontak</a></li>
-        </ul>
-      </nav>
-    </header>
 
-    <main id="konten" class="page">
-      <h1>Galeri Seduh Nusantara</h1>
-      <p>Selamat datang di galeri kami! Di sini Anda dapat melihat berbagai foto yang menampilkan produk kopi lokal kami, suasana kedai, dan momen-momen spesial yang kami abadikan.</p>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Galeri foto Seduh Nusantara: produk, proses seduh, tim, dan suasana kedai kopi di Pekalongan." />
+  <meta name="theme-color" content="#14203f" />
+  <link rel="icon" type="image/png" href="assets/images/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&family=Young+Serif&display=swap" rel="stylesheet" />
+  <title>Galeri Seduh Nusantara - Website UMKM</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
 
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/logo.png" alt="" width="36" height="36" />Seduh Nusantara</a>
+      <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false">
+        <span class="sr-only">Buka menu</span>
+        <span class="hamburger"></span>
+      </button>
+      <ul id="menu" class="nav-menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="tentang.html">Tentang Kami</a></li>
+        <li><a href="produk.html">Produk</a></li>
+        <li><a aria-current="page" href="galeri.html">Galeri</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="konten">
+    <section class="page-hero" aria-labelledby="galeri-title">
+      <div class="wrap">
+        <h1 id="galeri-title">Galeri Seduh Nusantara</h1>
+        <p>Selamat datang di galeri kami! Di sini Anda dapat melihat berbagai foto yang menampilkan produk kopi lokal kami, suasana kedai, dan momen-momen spesial yang kami abadikan.</p>
+      </div>
+    </section>
+
+    <div class="wrap section">
       <section aria-labelledby="media-title">
         <h2 id="media-title">Media Usaha</h2>
         <div class="gallery-grid">
-          <figure class="media-card">
-            <img src="assets/images/etalasekopi.jpg" width="1672" height="941" loading="lazy" alt="Etalase Kopi Seduh Nusantara" />
-            <figcaption>Etalase produk membantu pelanggan mengenali pilihan kopi.</figcaption>
-          </figure>
-          <figure class="media-card">
-            <img src="assets/images/proses-seduh.jpg" width="1374" height="1145" loading="lazy" alt="Barista menuang air panas ke dripper kopi" />
-            <figcaption>Proses seduh manual menjadi bagian dari cerita produk.</figcaption>
-          </figure>
           <figure class="media-card media-card-featured">
-            <span class="media-label">Tim Kami</span>
-            <img src="assets/images/tim-kami.jpg" width="1600" height="901" loading="lazy" alt="Tim Seduh Nusantara berfoto di depan kedai" />
-            <figcaption>Tim Seduh Nusantara, orang-orang di balik setiap cangkir.</figcaption>
-          </figure>
+          <span class="media-label">Tim Kami</span>
+          <img src="assets/images/tim-kami.jpg" width="1600" height="901" loading="lazy"
+            alt="Tim Seduh Nusantara berfoto di depan kedai" />
+          <figcaption>Tim Seduh Nusantara, orang-orang di balik setiap cangkir.</figcaption>
+        </figure>
           <figure class="media-card media-card-featured">
-            <span class="media-label">Suasana Kedai</span>
-            <img src="assets/images/interior-kedai.jpg" width="1672" height="940" loading="lazy" alt="Pengunjung berjilbab bekerja dengan laptop di dalam kedai Seduh Nusantara" />
-            <figcaption>Sudut kedai untuk belajar, bekerja, dan berdiskusi.</figcaption>
-          </figure>
+          <span class="media-label">Suasana Kedai</span>
+          <img src="assets/images/interior-kedai.jpg" width="1400" height="787" loading="lazy"
+            alt="Pengunjung berjilbab bekerja dengan laptop di dalam kedai Seduh Nusantara" />
+          <figcaption>Sudut kedai untuk belajar, bekerja, dan berdiskusi.</figcaption>
+        </figure>
           <figure class="media-card">
-            <img src="assets/images/biji-kopi.jpg" width="703" height="538" loading="lazy" alt="Biji kopi lokal pilihan" />
-            <figcaption>Biji kopi lokal sebelum digiling.</figcaption>
-          </figure>
+          <img src="assets/images/etalasekopi.jpg" width="1400" height="788" loading="lazy"
+            alt="Etalase Kopi Seduh Nusantara" />
+          <figcaption>Etalase produk membantu pelanggan mengenali pilihan kopi.</figcaption>
+        </figure>
           <figure class="media-card">
-            <img src="assets/images/gula-aren.jpg" width="703" height="535" loading="lazy" alt="Gula aren untuk kopi susu" />
-            <figcaption>Gula aren asli untuk Kopi Susu Gula Aren.</figcaption>
-          </figure>
+          <img src="assets/images/proses-seduh.jpg" width="1374" height="1145" loading="lazy"
+            alt="Barista menuang air panas ke dripper kopi" />
+          <figcaption>Proses seduh manual menjadi bagian dari cerita produk.</figcaption>
+        </figure>
+          <figure class="media-card">
+          <img src="assets/images/biji-kopi.jpg" width="703" height="538" loading="lazy"
+            alt="Biji kopi lokal pilihan" />
+          <figcaption>Biji kopi lokal sebelum digiling.</figcaption>
+        </figure>
+          <figure class="media-card">
+          <img src="assets/images/gula-aren.jpg" width="703" height="535" loading="lazy"
+            alt="Gula aren untuk kopi susu" />
+          <figcaption>Gula aren asli untuk Kopi Susu Gula Aren.</figcaption>
+        </figure>
         </div>
       </section>
 
       <section aria-labelledby="audio-title">
-        <div class="audio-box">
+      <div class="audio-box">
         <h2 id="audio-title">Audio</h2>
-        <p id="audio-note" >Musik santai bertema kedai kopi, menemani suasana Seduh Nusantara.</p>
+        <p id="audio-note">Musik santai bertema kedai kopi, menemani suasana Seduh Nusantara.</p>
         <audio controls aria-describedby="audio-note" src="assets/audio/coffee-shop-music.mp3">
           Browser Anda tidak mendukung pemutar audio.
         </audio>
       </div>
-      </section>
-    
-    </main>
-    <footer class="site-footer">
+    </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand">Seduh Nusantara</p>
+        <p>Jl. Pahlawan KM 5, Rowolaku, Kec. Kajen, Kabupaten Pekalongan</p>
+      </div>
       <p>&copy; 2026 Seduh Nusantara. Data pada halaman ini bersifat dummy.</p>
-    </footer>
-    <script src="js/script.js" defer></script>
-  </body>
+    </div>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+
 </html>

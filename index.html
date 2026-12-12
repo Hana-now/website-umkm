@@ -1,99 +1,124 @@
 <!doctype html>
 <html lang="id">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title> Seduh Nusantara - Website UMKM</title>
-        <link rel="stylesheet" href="css/style.css" />
-    </head>
-    <body>
-        <a class="skip-link" href="#konten">Lewati ke konten utama</a>
-        <header class="site-header">
-            <nav class="nav" aria-label="Navigasi Utama">
-                <a class="brand" href="index.html">Seduh Nusantara</a>
-                <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false">
-                    <span class="sr-only">Buka menu</span>
-                    <span class="hamburger"></span>
-                </button>
-                <ul id="menu" class="nav-menu">
-                    <li><a aria-current="page" href="index.html">Beranda</a></li>
-                    <li><a href="tentang.html">Tentang Kami</a></li>
-                    <li><a href="produk.html">Produk</a></li>
-                    <li><a href="galeri.html">Galeri</a></li>
-                    <li><a href="kontak.html">Kontak</a></li>
-                </ul>
-            </nav> 
-        </header>
 
-        <main id="konten" class="page">
-            <section class="hero" aria-labelledby="hero-title">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Seduh Nusantara, kedai kopi lokal di Kajen, Pekalongan. Lihat produk unggulan, jam buka, dan lokasi." />
+    <meta name="theme-color" content="#14203f" />
+    <link rel="icon" type="image/png" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&family=Young+Serif&display=swap"
+        rel="stylesheet" />
+    <title>Seduh Nusantara - Website UMKM</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+    <header class="site-header">
+        <nav class="nav" aria-label="Navigasi Utama">
+            <a class="brand" href="index.html"><img class="brand-mark" src="assets/images/logo.png" alt="" width="36"
+                    height="36" />Seduh Nusantara</a>
+            <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false">
+                <span class="sr-only">Buka menu</span>
+                <span class="hamburger"></span>
+            </button>
+            <ul id="menu" class="nav-menu">
+                <li><a aria-current="page" href="index.html">Beranda</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="konten">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="wrap hero-grid">
                 <div class="hero-content">
                     <p class="eyebrow">UMKM Pekalongan</p>
                     <h1 id="hero-title">Seduh Nusantara</h1>
-                    <p>Setiap cangkir adalah cerita - kopi lokal pilihan yang diseduh dengan hati, menemani setiap momen belajar, bekerja, dan berdiskusi.</p>
+                    <p>Setiap cangkir adalah cerita - kopi lokal pilihan yang diseduh dengan hati, menemani setiap momen
+                        belajar, bekerja, dan berdiskusi.</p>
                     <button id="promoButton" type="button">Lihat Promo Hari Ini</button>
                 </div>
-                <img src="assets/images/etalasekopi.jpg" width="1672" height="941" alt="Etalase Kopi Seduh Nusantara kemasan kopi lokal" class="hero-image" />
-            </section>
+                <img src="assets/images/etalasekopi.jpg" width="1400" height="788"
+                    alt="Etalase Kopi Seduh Nusantara kemasan kopi lokal" class="hero-image" />
+            </div>
+        </section>
 
-            <section aria-labelledby="produk-title">
+        <div class="wrap">
+            <section class="section" aria-labelledby="produk-title">
                 <h2 id="produk-title">Produk Unggulan</h2>
-
                 <div class="product-grid">
                     <article class="product-card">
-                        <img src="assets/images/KopiGayo.jpg" width="716" height="716" alt="Gambar Kopi Gayo" />
+                        <img src="assets/images/KopiGayo.jpg" width="716" height="716" loading="lazy"
+                            alt="Secangkir kopi Gayo hitam dengan biji kopi di piring" />
                         <h3>Kopi Gayo</h3>
                         <p>Kopi Arabika khas Gayo, Aceh, dengan aroma yang kaya dan rasa yang lembut.</p>
                         <p class="price">Rp 15.000</p>
                     </article>
-
                     <article class="product-card">
-                        <img src="assets/images/KopiTubruk.jpg" width="736" height="810" alt="Gambar Kopi Tubruk" />
+                        <img src="assets/images/KopiTubruk.jpg" width="900" height="990" loading="lazy"
+                            alt="Secangkir kopi tubruk dengan ampas di atas cangkir putih" />
                         <h3>Kopi Tubruk</h3>
-                        <p>Kopi tradisional khas Indonesia, dengan cita rasa yang khas dan kandungan kafein yang tinggi.</p>
+                        <p>Kopi tradisional khas Indonesia, dengan cita rasa yang khas dan kandungan kafein yang tinggi.
+                        </p>
                         <p class="price">Rp 68.000</p>
                     </article>
-
                     <article class="product-card">
-                        <img src="assets/images/KopiSGA.jpg" width="176" height="176" alt="Gambar Kopi Susu Gula Aren" />
+                        <img src="assets/images/KopiSGA.jpg" width="176" height="176" loading="lazy"
+                            alt="Segelas es kopi susu dengan sedotan" />
                         <h3>Kopi Susu Gula Aren</h3>
                         <p>Minuman kopi susu dengan tambahan gula aren, memberikan rasa manis yang nikmat.</p>
                         <p class="price">Rp 18.000</p>
                     </article>
-
                     <article class="product-card">
-                        <img src="assets/images/EsKopiNusantara.jpg" width="736" height="736" alt="Gambar Es Kopi Nusantara" />
+                        <img src="assets/images/EsKopiNusantara.jpg" width="736" height="736" loading="lazy"
+                            alt="Es kopi Nusantara berlapis susu dan cendol hijau" />
                         <h3>Es Kopi Nusantara</h3>
                         <p>Minuman dingin yang menggabungkan cita rasa kopi dengan cendol, es, dan susu.</p>
                         <p class="price">Rp 17.000</p>
                     </article>
                 </div>
+                <p><a class="button" href="produk.html">Lihat semua produk</a></p>
             </section>
 
-            <section aria-labelledby="info-title">
-                <h2 id="info-title">Jam Buka & Lokasi</h2>
-                <ul class="info">
-                    <li>Senin - Jumat: 08.00 - 21.00</li>
-                    <li>Sabtu - Minggu: 09.00 - 22.00</li>
-                </ul>
-                <p>Jl. Pahlawan KM 5, Rowolaku, Kec. Kajen, Kabupaten Pekalongan, Jawa Tengah 51161</p>
-                <a href="https://maps.app.goo.gl/16HwbC3v89cwfWYT9">Lihat di Google Maps</a>
+            <section class="section" aria-labelledby="info-title">
+                <h2 id="info-title">Jam Buka &amp; Lokasi</h2>
+                <div class="info-card info-split">
+                    <div>
+                        <h3>Jam buka</h3>
+                        <ul class="info">
+                            <li>Senin - Jumat: 08.00 - 21.00</li>
+                            <li>Sabtu - Minggu: 09.00 - 22.00</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>Lokasi</h3>
+                        <p>Jl. Pahlawan KM 5, Rowolaku, Kec. Kajen, Kabupaten Pekalongan, Jawa Tengah 51161</p>
+                        <p><a href="https://maps.app.goo.gl/16HwbC3v89cwfWYT9">Lihat di Google Maps</a> &middot; <a
+                                href="kontak.html">Hubungi kami</a></p>
+                    </div>
+                </div>
             </section>
-
-            <section id="kontak" aria-labelledby="kontak-title">
-                <h2 id="kontak-title">Kontak Singkat</h2>
-                <p><strong>Alamat:</strong> Jl. Pahlawan KM 5, Rowolaku, Kec. Kajen, Kabupaten Pekalongan</p>
-                <p><strong>Jam Layanan:</strong> Senin - Minggu, 09.00 - 20.00</p>
-                <p><strong>WhatsApp:</strong>
-                <a href="https://wa.me/6285956476021">
-                    Hubungi melalui WhatsApp</a>
-                </p>
-            </section>
-        </main>
-        <footer class="site-footer">
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <p class="footer-brand">Seduh Nusantara</p>
+                <p>Jl. Pahlawan KM 5, Rowolaku, Kec. Kajen, Kabupaten Pekalongan</p>
+            </div>
             <p>&copy; 2026 Seduh Nusantara. Data pada halaman ini bersifat dummy.</p>
-        </footer>
-        <script src="js/script.js"></script>
-        <script src="js/app.js" defer></script>
-    </body>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/app.js" defer></script>
+</body>
+
 </html>
